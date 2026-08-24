@@ -80,6 +80,11 @@ section{
     color: #fff;
     width: 70%;
     margin-top: 50px;
+    display: none;
+}
+.home .content.active{
+    display: block;
+
 }
 .home .content h2{
     font-size: 4rem;
@@ -151,11 +156,21 @@ section{
     box-shadow: 0 0 2px rgba(255, 255, 255, 0.5);
     transition: 0.3s ease;
 }
-.slider-navigation .nav-btn.active{
+.slide-navigation .nav-btn.active{
     background: #2696e9;
 }
-.slider-navigation .nav-btn:not("last-child"){
+.slide-navigation .nav-btn:not("last-child"){
     margin-right: 20px;
+}
+.video-slide{
+    position: absolute;
+    width: 100%;
+    clip-path: circle(0.5% at 0 46%);
+}
+.video-slide.active{
+    clip-path: circle(150% at 0 53%);
+    transition: 2s ease;
+    transition-property: clip-path;
 }
 .lisder-naigation .nav-btn:hover{
     transform: scale(1.2);
